@@ -1,0 +1,12 @@
+body {
+  padding-top: 70px;
+}
+
+.hero {
+  height: 100vh;
+  background: url('lapangan\ basket.jpg') center/cover no-repeat;
+}
+
+.hero h1, .hero p {
+  text-shadow: 2px 2px 5px rgb(15, 10, 86);
+}
